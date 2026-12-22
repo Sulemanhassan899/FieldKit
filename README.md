@@ -104,7 +104,7 @@ Then open [http://127.0.0.1:8765/live-guide/](http://127.0.0.1:8765/live-guide/)
 
 ### 4. Connect a project
 
-1. Open your project folder in Cursor.
+1. Open your project folder in your ide.
 2. Stay in the current chat. Keep your open tabs.
 3. Say:
 
@@ -217,19 +217,6 @@ bash ./tests/run.sh
 node ./open-dashboard.mjs --unattached
 ```
 
-Kit layout:
-
-- `core/` — detect, attach, doctor, dashboard builders
-- `dashboard/` — Live Guide UI and server
-- `skills/` — core FieldKit skills
-- `library/` — Awesome Skills library
-- `qa/` — QA tools
-- `archify/` — architecture maps
-- `review/` — reviewer router
-- `security/` — security scan
-- `github/` — GitHub command runner
-- `adapters/` — Cursor, Claude, Codex, Gemini, CLI
-- `assets/` — logo and icons
 
 ## Safety
 
