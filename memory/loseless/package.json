@@ -1,0 +1,37 @@
+{
+  "name": "loseless",
+  "version": "1.4.0",
+  "description": "Zero context drift, Arise execution gatekeeper, and Devil's Advocate cognitive discipline for coding agents.",
+  "keywords": [
+    "antigravity-plugin",
+    "gemini-extension",
+    "coding-agent",
+    "arise-protocol",
+    "devils-advocate",
+    "token-efficiency",
+    "zero-drift"
+  ],
+  "author": "Chandra (channdraa-afk)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/channdraa-afk/Loseless.git"
+  },
+  "bugs": {
+    "url": "https://github.com/channdraa-afk/Loseless/issues"
+  },
+  "homepage": "https://github.com/channdraa-afk/Loseless#readme",
+  "main": "index.js",
+  "types": "types/index.d.ts",
+  "bin": {
+    "loseless": "bin/loseless.js"
+  },
+  "scripts": {
+    "test": "node tests/scanner.test.js && node tests/manifests.test.js && node tests/hooks.test.js && node tests/blast-radius.test.js",
+    "debt": "node scripts/debt-scanner.js",
+    "blast-radius": "node scripts/blast-radius.js",
+    "benchmark": "node scripts/benchmark.js",
+    "benchmark:py": "python benchmarks/eval_runner.py",
+    "benchmark:live": "python benchmarks/eval_runner.py --live"
+  }
+}

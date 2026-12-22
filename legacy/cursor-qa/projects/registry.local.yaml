@@ -1,0 +1,5 @@
+projects:
+  obecno:
+    workspace_paths:
+      - /Users/hassan/Downloads/obecno
+    qa_root: /Users/hassan/Documents/obecno-archify/qa

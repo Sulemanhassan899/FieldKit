@@ -1,0 +1,2 @@
+description = "Display quick-reference card for all Loseless commands, modes, and protocols"
+prompt = "Display the Loseless Quick-Reference Card showing all 8 streamlined slash commands (/loseless, /loseless-gate, /loseless-blast, /loseless-debt, /loseless-clean, /loseless-critique, /loseless-browse, /loseless-help), cognitive modes (focus/idea), and the Arise Protocol authorization token."

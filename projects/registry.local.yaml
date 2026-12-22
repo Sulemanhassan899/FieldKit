@@ -1,0 +1,6 @@
+projects:
+  obecno:
+    workspace_paths:
+      - /Users/hassan/Downloads/obecno
+    archify_root: /Users/hassan/Documents/FieldKit/projects/obecno
+    qa_root: /Users/hassan/Documents/FieldKit/projects/obecno/qa

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "efd5df49-78aa-46d7-8599-0c1c202a3e52",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "/Users/hassan/Documents/Archify-kit/projects/obecno/architecture-obecno-screens-20261006-213714/manager-screens/candidate.json",
+  "output": "/Users/hassan/Documents/Archify-kit/projects/obecno/architecture-obecno-screens-20261006-213714/manager-screens/manager-screens.html",
+  "specification": {
+    "sha256": "a30c8e56202abcf4f281095585ed7abe1b2b9481dd59257435e53047803f62d1",
+    "bytes": 10816
+  },
+  "artifact": {
+    "sha256": "53b271af4768b9c2e544f4dd522e16fd691c5fcc5fdf412975efad1506c0aec8",
+    "bytes": 785808
+  }
+}

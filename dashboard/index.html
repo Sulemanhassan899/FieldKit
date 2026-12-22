@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FieldKit</title>
+  <link rel="icon" href="./logo.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <div class="brand">
+        <img class="brand-mark" src="./logo.png" alt="" width="28" height="28" />
+        <div>
+          <h1>FieldKit</h1>
+          <p class="subtitle">Overview · Architecture · QA · Review — live from disk</p>
+        </div>
+      </div>
+      <div class="header-meta">
+        <span id="live-status" class="pill pill-idle" title="Live update status">connecting…</span>
+        <span id="last-refresh" class="meta-time">—</span>
+      </div>
+    </header>
+
+    <nav class="tabs" role="tablist" aria-label="Live guide tabs">
+      <button type="button" class="tab is-active" role="tab" id="tab-overview" aria-selected="true" aria-controls="panel-overview" data-tab="overview">Overview</button>
+      <button type="button" class="tab" role="tab" id="tab-system" aria-selected="false" aria-controls="panel-system" data-tab="system">Current system</button>
+      <button type="button" class="tab" role="tab" id="tab-qa" aria-selected="false" aria-controls="panel-qa" data-tab="qa">QA Agent</button>
+      <button type="button" class="tab" role="tab" id="tab-review" aria-selected="false" aria-controls="panel-review" data-tab="review">Review</button>
+      <button type="button" class="tab" role="tab" id="tab-security" aria-selected="false" aria-controls="panel-security" data-tab="security">Security</button>
+      <button type="button" class="tab" role="tab" id="tab-skills" aria-selected="false" aria-controls="panel-skills" data-tab="skills">Skills</button>
+      <button type="button" class="tab" role="tab" id="tab-github" aria-selected="false" aria-controls="panel-github" data-tab="github">GitHub</button>
+      <button type="button" class="tab" role="tab" id="tab-release" aria-selected="false" aria-controls="panel-release" data-tab="release">Release</button>
+    </nav>
+
+    <main class="panels">
+      <section id="panel-overview" class="panel is-active" role="tabpanel" aria-labelledby="tab-overview">
+        <div class="overview-layout">
+          <div class="card">
+            <h2>Project summary</h2>
+            <div id="kit-overview" class="kit-copy">Loading summary…</div>
+          </div>
+          <div class="overview-split">
+            <div class="card">
+              <h2>Last GitHub push</h2>
+              <div id="kit-last-push" class="kit-copy">Loading last push…</div>
+            </div>
+            <div class="card">
+              <h2>Security</h2>
+              <div id="kit-overview-security" class="kit-copy">Loading security…</div>
+            </div>
+          </div>
+          <div class="card">
+            <h2>GitHub commands</h2>
+            <p class="card-hint">Click a command. The dashboard asks for the details that command needs, then asks you to confirm before anything is changed.</p>
+            <div id="kit-github-actions" class="gh-actions"></div>
+            <div id="kit-github-result" class="kit-copy kit-result" hidden></div>
+          </div>
+          <div class="card">
+            <h2>Work summary</h2>
+            <div id="kit-work-summary" class="kit-copy">Loading work summary…</div>
+          </div>
+        </div>
+      </section>
+      <section id="panel-review" class="panel" role="tabpanel" aria-labelledby="tab-review" hidden>
+        <div class="tab-stack">
+          <div class="card"><h2>Work summary</h2><div id="kit-work-review" class="kit-copy">No review yet.</div></div>
+          <div class="card"><h2>Review findings</h2><div id="kit-review" class="kit-copy">No review yet.</div></div>
+        </div>
+      </section>
+      <section id="panel-security" class="panel" role="tabpanel" aria-labelledby="tab-security" hidden>
+        <div class="tab-stack">
+          <div class="card"><h2>Work summary</h2><div id="kit-work-security" class="kit-copy">No scan yet.</div></div>
+          <div class="card"><h2>Security scan</h2><div id="kit-security" class="kit-copy">No scan yet.</div></div>
+        </div>
+      </section>
+      <section id="panel-skills" class="panel" role="tabpanel" aria-labelledby="tab-skills" hidden>
+        <div class="tab-stack">
+          <div class="card"><h2>Work summary</h2><div id="kit-work-skills" class="kit-copy">No skill set yet.</div></div>
+          <div class="card">
+            <h2>Skills and commands</h2>
+            <label class="kit-search-label" for="kit-skill-search">Search skills</label>
+            <input id="kit-skill-search" class="kit-search" type="search" placeholder="Search core skills, commands, or any of the 3,900 library skills">
+            <div id="kit-skills">No skill set yet.</div>
+          </div>
+        </div>
+      </section>
+      <section id="panel-github" class="panel" role="tabpanel" aria-labelledby="tab-github" hidden>
+        <div class="tab-stack">
+          <div class="card"><h2>Work summary</h2><div id="kit-work-github" class="kit-copy">No GitHub status yet.</div></div>
+          <div class="card">
+            <h2>GitHub</h2>
+            <div id="kit-github" class="kit-copy">No GitHub status yet.</div>
+            <div id="kit-github-actions-tab" class="gh-actions"></div>
+          </div>
+        </div>
+      </section>
+      <section id="panel-release" class="panel" role="tabpanel" aria-labelledby="tab-release" hidden>
+        <div class="tab-stack">
+          <div class="card"><h2>Work summary</h2><div id="kit-work-release" class="kit-copy">Run doctor after attach.</div></div>
+          <div class="card"><h2>Release doctor</h2><div id="kit-release" class="kit-copy">Run doctor after attach.</div></div>
+        </div>
+      </section>
+
+      <!-- Tab 1: embed existing full architecture guide (diagrams unchanged) -->
+      <section
+        id="panel-system"
+        class="panel"
+        role="tabpanel"
+        aria-labelledby="tab-system"
+        hidden
+      >
+        <div class="card kit-tab-summary"><h2>Work summary</h2><div id="kit-work-system" class="kit-copy">This tab shows the current system architecture.</div></div>
+        <iframe
+          id="system-frame"
+          class="system-frame"
+          title="Current system architecture guide"
+          src="../architecture-obecno-api-guide-20261006-222000/obecno-api-full-guide.html"
+        ></iframe>
+      </section>
+
+      <!-- Tab 2: QA scenarios + results -->
+      <section
+        id="panel-qa"
+        class="panel"
+        role="tabpanel"
+        aria-labelledby="tab-qa"
+        hidden
+      >
+        <div class="card kit-tab-summary"><h2>Work summary</h2><div id="kit-work-qa" class="kit-copy">No QA run yet.</div></div>
+        <div class="qa-layout">
+          <aside class="qa-sidebar">
+            <div class="card">
+              <h2>Latest run</h2>
+              <div id="qa-summary" class="summary-block">
+                <p class="empty">No results yet. When a QA run writes under <code>qa/results/</code>, counts appear here.</p>
+              </div>
+            </div>
+            <div class="card">
+              <h2>Runs</h2>
+              <ul id="qa-runs" class="run-list">
+                <li class="empty">Waiting for runs…</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h2>Excel reports</h2>
+              <p class="card-hint">Sheet6-style workbooks for this run. Download to open in Excel / Google Sheets.</p>
+              <div id="qa-excel" class="excel-list">
+                <p class="empty">No Excel report yet for this run.</p>
+              </div>
+            </div>
+          </aside>
+
+          <div class="qa-main">
+            <div class="card excel-viewer-card" id="excel-viewer-card">
+              <div class="excel-viewer-head">
+                <div class="excel-banner-text">
+                  <h2>Excel sheet</h2>
+                  <p id="excel-banner-sub">Sheet6 preview for the selected run.</p>
+                </div>
+                <div id="excel-banner-actions" class="excel-banner-actions"></div>
+              </div>
+              <div id="excel-sheet-tabs" class="excel-sheet-tabs" hidden></div>
+              <div id="excel-table-wrap" class="excel-table-wrap">
+                <p class="empty">Select a run to preview its Excel report here.</p>
+              </div>
+              <p id="excel-action-toast" class="excel-action-toast" hidden></p>
+            </div>
+            <div class="card card-grow">
+              <div class="card-head">
+                <h2>Test scenarios</h2>
+                <div id="scenario-stats" class="stat-row"></div>
+              </div>
+              <div id="scenario-filters" class="filters" hidden></div>
+              <div id="scenario-list" class="scenario-list">
+                <p class="empty">Loading catalog from <code>qa/catalog/scenarios.json</code>…</p>
+              </div>
+            </div>
+            <div class="card">
+              <h2>Bug notes</h2>
+              <div id="qa-bugs" class="bug-list">
+                <p class="empty">No bug notes in the latest summary.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Status report drawer -->
+  <div id="status-drawer" class="drawer" hidden>
+    <div class="drawer-backdrop" data-close-drawer></div>
+    <aside class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+      <header class="drawer-head">
+        <div>
+          <h2 id="drawer-title">Status report</h2>
+          <p id="drawer-sub" class="drawer-sub"></p>
+        </div>
+        <button type="button" class="drawer-close" data-close-drawer aria-label="Close">×</button>
+      </header>
+      <div id="drawer-body" class="drawer-body"></div>
+    </aside>
+  </div>
+
+  <script type="module">
+  import { applyManifest } from "./manifest-loader.js";
+  const info = await applyManifest();
+  // app.js reads hash/query; set default tab hint
+  if (info?.defaultTab && !location.hash && !new URLSearchParams(location.search).get("tab")) {
+    history.replaceState(null, "", `?tab=${info.defaultTab}#${info.defaultTab}`);
+  }
+</script>
+  <div id="gh-modal" class="gh-modal" hidden>
+    <div class="gh-modal-backdrop" data-gh-close></div>
+    <form id="gh-form" class="gh-modal-panel" role="dialog" aria-modal="true" aria-labelledby="gh-modal-title">
+      <header class="gh-modal-head">
+        <h2 id="gh-modal-title">GitHub command</h2>
+        <button type="button" class="drawer-close" data-gh-close aria-label="Close">×</button>
+      </header>
+      <p id="gh-modal-help" class="card-hint"></p>
+      <div id="gh-fields" class="gh-fields"></div>
+      <p id="gh-modal-error" class="gh-error" hidden></p>
+      <div class="gh-modal-actions">
+        <button type="button" class="gh-btn" data-gh-close>Cancel</button>
+        <button type="submit" class="gh-btn gh-btn-primary" id="gh-submit">Continue</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="./app.js" type="module"></script>
+<script src="./kit-panels.js"></script>
+</body>
+</html>

@@ -1,0 +1,2 @@
+description = "Set AI mindset: /loseless [focus | idea | auto | status]"
+prompt = "Engage Loseless cognitive mode {{args}}. If focus (or cold): deterministic engineering precision and zero-fluff root-cause analysis. If idea (or warm): divergent creative brainstorming and multi-angle exploration. If auto: detect intent automatically. If status: display active mode and protocol telemetry."

@@ -1,0 +1,6 @@
+{
+  "name": "loseless",
+  "version": "1.4.0",
+  "description": "Zero context drift, Arise execution gatekeeper, physical hook runtime, and Devil's Advocate reasoning engine.",
+  "contextFileName": "rules/AGENTS.md"
+}

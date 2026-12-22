@@ -1,0 +1,12 @@
+# Nested clone history stays local. Skill files are committed.
+library/awesome-skills/.git/
+
+# Local secrets. Never commit these.
+**/credentials.local.yaml
+**/.env
+**/.env.*
+!**/.env.example
+
+# OS junk
+.DS_Store
+Thumbs.db

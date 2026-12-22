@@ -1,0 +1,356 @@
+{
+  "active": [
+    "wake-and-attach",
+    "session-context",
+    "project-summary",
+    "human-gates",
+    "doctor",
+    "platform-review",
+    "flutter-expert",
+    "mobile-design",
+    "mobile-security-coder"
+  ],
+  "library": "library/awesome-skills",
+  "library_count": 3899,
+  "library_categories": 132,
+  "tables": {
+    "core_skills": [
+      {
+        "name": "andrej-karpathy",
+        "run": "Say: use andrej-karpathy",
+        "does": "Behavioral guidelines to reduce common LLM coding mistakes. Use when writing, reviewing, or refactoring code to avoid overcomplication, make surgical changes, surface assumptions, and define verifiable success criteria."
+      },
+      {
+        "name": "api-design-principles",
+        "run": "Say: use api-design-principles",
+        "does": "Master REST and GraphQL API design principles to build intuitive, scalable, and maintainable APIs that delight developers and stand the test of time."
+      },
+      {
+        "name": "archify",
+        "run": "Say: Make the archify of this project",
+        "does": "Create validated architecture, workflow, sequence, data-flow, lifecycle/state, ERD, class, tree, timeline, and waterfall diagrams as explorable standalone HTML with dark/light themes, motion and image/SVG/WebM export. Accept requirements or Mermaid; inspect repository evidence for code-backed diagrams. Use when visualizing systems, API calls, pipelines, schemas, histories, timings, or everyday steps, parts, relationships and states. Also turn an answer into a one-page explainer, with the conclusion first, structured panels, native diagrams and charts, when the user asks for a page, an explainer or an answer to share (\u505a\u6210\u4e00\u9875, \u7528\u9875\u9762\u8bb2), or proactively when the user's rules opt in with an [archify explainer: ...] line. Not for dashboards."
+      },
+      {
+        "name": "doctor",
+        "run": "Say: doctor. Or: bash ~/Documents/FieldKit/core/doctor.sh .",
+        "does": "Check if the project can run, test, and ship."
+      },
+      {
+        "name": "e2e-testing-patterns",
+        "run": "Say: use e2e-testing-patterns",
+        "does": "Build reliable, fast, and maintainable end-to-end test suites that provide confidence to ship code quickly and catch regressions before users do."
+      },
+      {
+        "name": "flutter-expert",
+        "run": "Say: use flutter-expert. The agent also loads it on Flutter projects.",
+        "does": "Master Flutter development with Dart 3, advanced widgets, and multi-platform deployment."
+      },
+      {
+        "name": "mobile-design",
+        "run": "Say: use mobile-design. Loaded on mobile projects.",
+        "does": "Design and review iOS, Android, React Native or Flutter interfaces for touch, accessibility, navigation, offline behavior and measured performance. Use for mobile app UI work; not a mobile compliance certification."
+      },
+      {
+        "name": "mobile-developer",
+        "run": "Say: use mobile-developer. Loaded on iOS, Android, and React Native.",
+        "does": "Develop React Native, Flutter, or native mobile apps with modern architecture patterns. Masters cross-platform development, native integrations, offline sync, and app store optimization."
+      },
+      {
+        "name": "mobile-security-coder",
+        "run": "Say: use mobile-security-coder. Or: scan security",
+        "does": "Expert in secure mobile coding practices specializing in input validation, WebView security, and mobile-specific security patterns."
+      },
+      {
+        "name": "platform-review",
+        "run": "Say: review my changes",
+        "does": "Review code with the current platform reviewer, or the built kit reviewer."
+      },
+      {
+        "name": "project-summary",
+        "run": "Runs after wake up. Read the Overview tab.",
+        "does": "Write a short project summary after attach."
+      },
+      {
+        "name": "session-context",
+        "run": "Runs on wake up. Or: bash ~/Documents/FieldKit/core/session-context.sh .",
+        "does": "Read open tabs, git changes, and work already done."
+      },
+      {
+        "name": "systematic-debugging",
+        "run": "Say: use systematic-debugging",
+        "does": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes"
+      },
+      {
+        "name": "wake-and-attach",
+        "run": "Say: wake up",
+        "does": "Attach the kit to the open project in the current chat."
+      },
+      {
+        "name": "zero-drift",
+        "run": "Say: read the task memory and continue",
+        "does": "Two-rule grounding system \u2014 named responses and a living task document for seamless context handoff"
+      },
+      {
+        "name": "human-gates",
+        "run": "The agent asks before commit, push, merge, publish, or secrets.",
+        "does": "Keeps you in the loop. Risky GitHub and release actions wait for your yes."
+      }
+    ],
+    "agent_skills": [
+      {
+        "name": "wake-and-attach",
+        "run": "Say: wake up",
+        "does": "Attaches the kit to the open project in the current chat, reads current work, and opens the dashboard."
+      },
+      {
+        "name": "session-context",
+        "run": "Runs on wake up. Or: bash ~/Documents/FieldKit/core/session-context.sh .",
+        "does": "Reads open tabs, git changes, and work already done so the agent does not start from zero."
+      },
+      {
+        "name": "project-summary",
+        "run": "Runs after wake up. Read the Overview tab.",
+        "does": "Writes and shows the project summary for the attached workspace."
+      },
+      {
+        "name": "human-gates",
+        "run": "The agent asks before commit, push, merge, publish, or secrets.",
+        "does": "Keeps you in the loop. Risky GitHub and release actions wait for your yes."
+      },
+      {
+        "name": "doctor",
+        "run": "Say: doctor. Or: bash ~/Documents/FieldKit/core/doctor.sh .",
+        "does": "Checks if the project can run, test, and ship."
+      },
+      {
+        "name": "platform-review",
+        "run": "Say: review my changes",
+        "does": "Uses this platform's reviewer. If none exists, runs the kit reviewer."
+      },
+      {
+        "name": "flutter-expert",
+        "run": "Say: use flutter-expert. The agent also loads it on Flutter projects.",
+        "does": "Guides Flutter and Dart work: widgets, state, and multi-platform builds."
+      },
+      {
+        "name": "mobile-design",
+        "run": "Say: use mobile-design. Loaded on mobile projects.",
+        "does": "Reviews mobile UI for touch, accessibility, navigation, and performance."
+      },
+      {
+        "name": "mobile-security-coder",
+        "run": "Say: use mobile-security-coder. Or: scan security",
+        "does": "Checks mobile security: input validation, WebView, storage, and secrets."
+      },
+      {
+        "name": "archify",
+        "run": "Say: Make the archify of this project",
+        "does": "Builds architecture, workflow, and data-flow diagrams for the current project."
+      },
+      {
+        "name": "zero-drift",
+        "run": "Say: read the task memory and continue",
+        "does": "Keeps a living TASK.md so work can resume without losing context."
+      }
+    ],
+    "agent_commands": [
+      {
+        "name": "Wake and attach",
+        "run": "wake up",
+        "does": "Attach the kit to this project, write the summary, and open Live Guide."
+      },
+      {
+        "name": "QA agent",
+        "run": "wake up QA",
+        "does": "Run QA for the current project and refresh Archify unless skip_archify is set."
+      },
+      {
+        "name": "Release QA",
+        "run": "make a apk release build and wake up the QA agent",
+        "does": "Build a release APK on Flutter, run QA, attach Archify, then open Live Guide."
+      },
+      {
+        "name": "Screen QA",
+        "run": "wake up the agent and QA this screen and its widgets (FILE) (WHAT_TO_QA)",
+        "does": "QA one screen and its widgets, then open Live Guide."
+      },
+      {
+        "name": "Archify",
+        "run": "Make the archify of this project",
+        "does": "Create or refresh the architecture guide for this project."
+      },
+      {
+        "name": "Review",
+        "run": "review my changes",
+        "does": "Review the current diff with the platform reviewer or the kit reviewer."
+      },
+      {
+        "name": "Security scan",
+        "run": "scan security",
+        "does": "Scan the project for secret markers and security issues. Secret values are not printed."
+      },
+      {
+        "name": "Doctor",
+        "run": "doctor",
+        "does": "Check run, test, and ship commands for this project."
+      },
+      {
+        "name": "Promote QA draft",
+        "run": "promote QA draft DRAFT-...",
+        "does": "Turn a QA draft into a real run after you approve it."
+      },
+      {
+        "name": "Resume task",
+        "run": "read the task memory and continue",
+        "does": "Read TASK.md and continue the current task."
+      },
+      {
+        "name": "Install kit",
+        "run": "bash ~/Documents/FieldKit/install.sh",
+        "does": "Install wake rules and kit skills. Stay in the current chat after install."
+      },
+      {
+        "name": "Attach script",
+        "run": "bash ~/Documents/FieldKit/core/attach.sh .",
+        "does": "Attach the kit to the current folder from the terminal."
+      },
+      {
+        "name": "Kit tests",
+        "run": "bash ~/Documents/FieldKit/tests/run.sh",
+        "does": "Run the kit self-check."
+      },
+      {
+        "name": "Dashboard Push",
+        "run": "Live Guide \u2192 Push. Choose current or new branch, enter commit name if needed, confirm.",
+        "does": "Commit local changes if needed and push. Asks before changing the repo."
+      },
+      {
+        "name": "Dashboard Commit",
+        "run": "Live Guide \u2192 Commit. Enter commit name, confirm.",
+        "does": "Create a git commit after you confirm."
+      }
+    ],
+    "github_commands": [
+      {
+        "name": "gh auth",
+        "run": "gh auth status",
+        "does": "Sign in and check GitHub login."
+      },
+      {
+        "name": "gh repo",
+        "run": "gh repo view",
+        "does": "Clone, create, view repos."
+      },
+      {
+        "name": "gh issue",
+        "run": "gh issue list",
+        "does": "Issues and comments."
+      },
+      {
+        "name": "gh pr",
+        "run": "gh pr checks",
+        "does": "Pull requests, checks, review."
+      },
+      {
+        "name": "gh release",
+        "run": "gh release list",
+        "does": "Releases and files."
+      },
+      {
+        "name": "gh workflow / run",
+        "run": "gh run list",
+        "does": "CI workflows and results."
+      },
+      {
+        "name": "gh secret / variable",
+        "run": "Ask before any change. Example: gh secret list",
+        "does": "Repo secrets and variables."
+      },
+      {
+        "name": "gh api",
+        "run": "gh api repos/{owner}/{repo}",
+        "does": "Any GitHub API call. Use when no shortcut exists."
+      },
+      {
+        "name": "gh search",
+        "run": "gh search issues bug",
+        "does": "Search code, PRs, issues."
+      },
+      {
+        "name": "gh skill",
+        "run": "Newer gh versions. Example: gh skill --help",
+        "does": "Install agent skills."
+      },
+      {
+        "name": "gh project / label",
+        "run": "gh project list",
+        "does": "Boards and labels."
+      },
+      {
+        "name": "gh attestation",
+        "run": "gh attestation verify <file>",
+        "does": "Verify signed build files. Release safety."
+      },
+      {
+        "name": "gh browse",
+        "run": "gh browse",
+        "does": "Open the repo, issue, or pull request in the browser."
+      },
+      {
+        "name": "gh status",
+        "run": "gh status",
+        "does": "Show issues, pull requests, and notifications for your repos."
+      },
+      {
+        "name": "gh cache",
+        "run": "gh cache list",
+        "does": "List and manage GitHub Actions caches."
+      },
+      {
+        "name": "gh gist",
+        "run": "gh gist list",
+        "does": "Create and manage gists."
+      },
+      {
+        "name": "gh codespace",
+        "run": "gh codespace list",
+        "does": "Connect to and manage codespaces."
+      },
+      {
+        "name": "gh org",
+        "run": "gh org list",
+        "does": "Manage organizations."
+      },
+      {
+        "name": "gh ruleset",
+        "run": "gh ruleset list. Ask before any change.",
+        "does": "View repo rulesets."
+      },
+      {
+        "name": "gh ssh-key / gpg-key",
+        "run": "gh ssh-key list. Ask before any change.",
+        "does": "Manage SSH and GPG keys."
+      },
+      {
+        "name": "git status",
+        "run": "git status -sb",
+        "does": "Show the current branch and uncommitted files."
+      },
+      {
+        "name": "git fetch / pull",
+        "run": "git fetch --all --prune    then    git pull --ff-only",
+        "does": "Download remote commits and fast-forward the current branch."
+      },
+      {
+        "name": "git commit",
+        "run": "git commit -m \"Commit name\". Ask first.",
+        "does": "Save staged work as a local commit."
+      },
+      {
+        "name": "git push",
+        "run": "git push -u origin HEAD. Ask first. Never force push.",
+        "does": "Send the current branch to GitHub."
+      }
+    ]
+  }
+}

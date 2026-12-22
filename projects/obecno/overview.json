@@ -1,0 +1,311 @@
+{
+  "project_name": "obecno",
+  "project_type": "flutter",
+  "workspace": "/Users/hassan/Downloads/obecno",
+  "run": "flutter run",
+  "test": "flutter test",
+  "build": "flutter build apk --release",
+  "reviewer": "Use Cursor Bugbot, /agent-review, and Security Review",
+  "active_skills": [
+    "wake-and-attach",
+    "session-context",
+    "project-summary",
+    "human-gates",
+    "doctor",
+    "platform-review",
+    "flutter-expert",
+    "mobile-design",
+    "mobile-security-coder"
+  ],
+  "updated": "2026-12-22T21:42:55",
+  "next_step": "Read this summary, then ask to plan, fix, test, review, or ship.",
+  "gates": [
+    "scope",
+    "risky edits",
+    "commit",
+    "push/merge",
+    "publish",
+    "secrets"
+  ],
+  "description": "Obecno location-based attendance",
+  "features": [
+    "alerts",
+    "auth",
+    "clock",
+    "employee_module",
+    "join",
+    "launch",
+    "manager_module",
+    "more",
+    "shared_attendance"
+  ],
+  "full_summary": "obecno is a flutter project at /Users/hassan/Downloads/obecno. Obecno location-based attendance. Main areas: alerts, auth, clock, employee_module, join, launch, manager_module, more, shared_attendance. Run with `flutter run`. Test with `flutter test`. Build with `flutter build apk --release`. Current git branch: 2026-11-01. Remote: https://github.com/Sulemanhassan899/obecno.git. Reviewer: Use Cursor Bugbot, /agent-review, and Security Review. Active skills: wake-and-attach, session-context, project-summary, human-gates, doctor, platform-review, flutter-expert, mobile-design, mobile-security-coder.",
+  "last_push": {
+    "repo": "Sulemanhassan899/obecno",
+    "url": "https://github.com/Sulemanhassan899/obecno",
+    "description": "Attendanc App",
+    "default_branch": "main",
+    "pushed_at": "2026-11-03T17:54:22Z",
+    "branch": "2026-11-01",
+    "sha": "aa902d6",
+    "date": "2026-11-03T17:53:51Z",
+    "message": "2026-11-03: Refresh attendance, leaves, and the clock location sheet.",
+    "author": "Hassan"
+  },
+  "security": {
+    "status": "needs review",
+    "updated": "2026-12-22T19:35:44",
+    "count": 1,
+    "findings": [
+      {
+        "file": "lib/shared/bottom_sheets/location_sheet/google_map_location_picker.dart",
+        "finding": "Possible secret marker: api_key"
+      }
+    ],
+    "summary": "1 security finding(s). Check the listed files before commit or push. Secret values are not shown."
+  },
+  "review": {
+    "reviewer": "built kit reviewer",
+    "count": 1,
+    "findings": [
+      {
+        "severity": "high",
+        "location": "diff",
+        "finding": "Diff may contain a secret-like string. Check before commit."
+      }
+    ],
+    "summary": "1 review finding(s). Read them before commit."
+  },
+  "qa": {
+    "run_id": "20261009-2140-release",
+    "title": "RELEASE",
+    "counts": {},
+    "summary": "Latest QA run: RELEASE."
+  },
+  "git": {
+    "branch": "2026-11-01",
+    "dirty_count": 33,
+    "dirty_files": [
+      "ndroid/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+      "android/app/src/main/res/mipmap-mdpi/ic_launcher.png",
+      "android/app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+      "android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "ios/Podfile",
+      "ios/Podfile.lock",
+      "ios/Runner.xcodeproj/project.pbxproj",
+      "ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme",
+      "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png",
+      "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@2x.png",
+      "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@3x.png",
+      "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@1x.png",
+      "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@2x.png",
+      "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@3x.png",
+      "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@1x.png",
+      "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@2x.png",
+      "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@3x.png",
+      "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@2x.png",
+      "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png",
+      "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@1x.png",
+      "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@2x.png",
+      "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-83.5x83.5@2x.png",
+      "ios/Runner/Info.plist",
+      "lib/core/constants/app_strings.dart",
+      ".cursor/",
+      ".qa-shots/",
+      "TASK-full-skills-library-and-unattached-dashboard.md",
+      "TASK-live-guide-overview-brief.md",
+      "TASK-skills-tab-command-table.md",
+      "TASK.md",
+      "obecno-ios-employee/"
+    ],
+    "last_local_commit": {
+      "sha": "aa902d6",
+      "date": "2026-11-03T22:53:51+05:00",
+      "message": "2026-11-03: Refresh attendance, leaves, and the clock location sheet."
+    },
+    "remote": "https://github.com/Sulemanhassan899/obecno.git"
+  },
+  "work_summary": {
+    "text": "You are on branch 2026-11-01. 33 local file(s) have uncommitted changes. Last local commit: aa902d6 2026-11-03: Refresh attendance, leaves, and the clock location sheet.. 1 review finding(s). Read them before commit. 1 security finding(s). Check the listed files before commit or push. Secret values are not shown. Latest QA run: RELEASE. Task note: Waiting for the user to pick a name. No rename has been done.",
+    "next_step": "Check the security findings first, then decide on commit or push.",
+    "dirty_count": 33,
+    "branch": "2026-11-01",
+    "task_state": "Waiting for the user to pick a name. No rename has been done."
+  },
+  "github_actions": [
+    {
+      "id": "status",
+      "label": "Status",
+      "mutates": false,
+      "prompts": []
+    },
+    {
+      "id": "fetch",
+      "label": "Fetch",
+      "mutates": false,
+      "prompts": []
+    },
+    {
+      "id": "pull",
+      "label": "Pull",
+      "mutates": true,
+      "prompts": [
+        {
+          "id": "confirm",
+          "label": "Pull latest commits into this branch?",
+          "type": "confirm"
+        }
+      ]
+    },
+    {
+      "id": "commit",
+      "label": "Commit",
+      "mutates": true,
+      "prompts": [
+        {
+          "id": "commit_message",
+          "label": "Commit name",
+          "type": "text"
+        },
+        {
+          "id": "confirm",
+          "label": "Create this commit?",
+          "type": "confirm"
+        }
+      ]
+    },
+    {
+      "id": "push",
+      "label": "Push",
+      "mutates": true,
+      "prompts": [
+        {
+          "id": "branch_mode",
+          "label": "Push to the current branch or a new branch?",
+          "type": "choice",
+          "options": [
+            {
+              "id": "current",
+              "label": "Current branch"
+            },
+            {
+              "id": "new",
+              "label": "New branch"
+            }
+          ]
+        },
+        {
+          "id": "branch_name",
+          "label": "New branch name",
+          "type": "text",
+          "when": {
+            "branch_mode": "new"
+          }
+        },
+        {
+          "id": "commit_message",
+          "label": "Commit name (needed if there are uncommitted changes)",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "id": "confirm",
+          "label": "Push now?",
+          "type": "confirm"
+        }
+      ]
+    },
+    {
+      "id": "branch",
+      "label": "New branch",
+      "mutates": true,
+      "prompts": [
+        {
+          "id": "branch_name",
+          "label": "New branch name",
+          "type": "text"
+        },
+        {
+          "id": "confirm",
+          "label": "Create and switch to this branch?",
+          "type": "confirm"
+        }
+      ]
+    },
+    {
+      "id": "checkout",
+      "label": "Switch branch",
+      "mutates": true,
+      "prompts": [
+        {
+          "id": "branch_name",
+          "label": "Branch to switch to",
+          "type": "text"
+        },
+        {
+          "id": "confirm",
+          "label": "Switch branch?",
+          "type": "confirm"
+        }
+      ]
+    },
+    {
+      "id": "pr_create",
+      "label": "Create PR",
+      "mutates": true,
+      "prompts": [
+        {
+          "id": "title",
+          "label": "Pull request title",
+          "type": "text"
+        },
+        {
+          "id": "body",
+          "label": "Pull request summary",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "id": "base",
+          "label": "Base branch",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "id": "confirm",
+          "label": "Create this pull request?",
+          "type": "confirm"
+        }
+      ]
+    },
+    {
+      "id": "pr_merge",
+      "label": "Merge PR",
+      "mutates": true,
+      "prompts": [
+        {
+          "id": "pr_number",
+          "label": "Pull request number",
+          "type": "text"
+        },
+        {
+          "id": "confirm",
+          "label": "Merge this pull request?",
+          "type": "confirm"
+        }
+      ]
+    }
+  ],
+  "tab_summaries": {
+    "overview": "You are on branch 2026-11-01. 33 local file(s) have uncommitted changes. Last local commit: aa902d6 2026-11-03: Refresh attendance, leaves, and the clock location sheet.. 1 review finding(s). Read them before commit. 1 security finding(s). Check the listed files before commit or push. Secret values are not shown. Latest QA run: RELEASE. Task note: Waiting for the user to pick a name. No rename has been done.",
+    "system": "This tab shows the current system architecture for the attached project.",
+    "qa": "Latest QA run: RELEASE.",
+    "review": "1 review finding(s). Read them before commit.",
+    "security": "1 security finding(s). Check the listed files before commit or push. Secret values are not shown.",
+    "skills": "Active skills: wake-and-attach, session-context, project-summary, human-gates, doctor, platform-review, flutter-expert, mobile-design, mobile-security-coder.",
+    "github": "Branch 2026-11-01. Last GitHub push aa902d6 on 2026-11-03T17:53:51Z: 2026-11-03: Refresh attendance, leaves, and the clock location sheet.. Use the buttons; mutating commands ask for details and confirm.",
+    "release": "Run: ready if the project type is known. Test and ship commands are in the project summary. Check the security findings first, then decide on commit or push."
+  }
+}

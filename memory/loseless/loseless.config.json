@@ -1,0 +1,8 @@
+{
+  "gateKeyword": "Arise",
+  "ariseMode": "strict",
+  "fastTrackMicroDiffs": true,
+  "strictMode": true,
+  "cognitiveMode": "auto",
+  "autoInjectGatekeeperCard": true
+}

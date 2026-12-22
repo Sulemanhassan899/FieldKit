@@ -1,0 +1,60 @@
+---
+description: FieldKit wake — attach, QA, Archify, review, dashboard
+alwaysApply: true
+---
+
+# FieldKit
+
+Kit home: `~/Documents/FieldKit`
+
+Stay in the current chat. Do not ask the user to reload or start a new chat.
+Read open tabs, focused file, git changes, and work already done.
+
+## open dashboard
+
+When the user says `open dashboard`, or the agent needs the dashboard and no project is attached:
+
+`node ~/Documents/FieldKit/open-dashboard.mjs --unattached`
+
+On Windows the same file works with Node. Double-click `FieldKit.app` on Mac or `FieldKit.exe` on Windows.
+
+The dashboard opens with no project attached. Skills, agent commands, and GitHub commands still show. Overview says no project is attached.
+
+## wake up
+
+When the user says `wake up`:
+
+1. `bash ~/Documents/FieldKit/core/attach.sh "$(pwd)"`
+2. Read `~/Documents/FieldKit/projects/<name>/summary.md`
+3. Open dashboard:
+   `bash ~/Documents/FieldKit/archify/tools/ensure-live-guide.sh "<PROJECT_ROOT>" overview`
+
+## QA wake
+
+When the user says `wake up QA` or `make a apk release build and wake up the QA agent`:
+
+1. Resolve roots:
+   ```bash
+   eval "$(bash ~/Documents/FieldKit/core/resolve-roots.sh "$(pwd)")"
+   ```
+2. Build with the project type from `core/detect-project.sh`. Flutter still uses a release APK.
+3. Run QA. Never edit app source.
+4. Refresh Archify unless `skip_archify: true`.
+5. Open Live Guide.
+
+## Screen QA
+
+`wake up the agent and QA this screen and its widgets (FILE) (WHAT_TO_QA)`
+
+Use the open tab if FILE is omitted.
+
+## Review
+
+`review my changes` → `bash ~/Documents/FieldKit/review/route.sh cursor`
+
+## Hard rules
+
+- Never edit product app source for QA or Archify
+- Write QA under `$QA_ROOT`
+- Write Archify under `$ARCHIFY_ROOT`
+- Open the dashboard when done

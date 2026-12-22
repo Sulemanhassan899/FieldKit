@@ -1,0 +1,196 @@
+{
+  "attached": false,
+  "project_name": "",
+  "project_type": "",
+  "workspace": "",
+  "full_summary": "No project is attached. The dashboard still opens. Skills, agent commands, and GitHub commands are available. Open a project folder and say wake up to attach that project.",
+  "last_push": {
+    "error": "No project is attached, so there is no GitHub remote to read."
+  },
+  "security": {
+    "status": "idle",
+    "count": 0,
+    "findings": [],
+    "summary": "No project is attached. Security scan waits until you say wake up in a project."
+  },
+  "work_summary": {
+    "text": "No project is attached. The dashboard still opens. Skills, agent commands, and GitHub commands are available. Open a project folder and say wake up to attach that project.",
+    "next_step": "Open a project and say wake up, or browse the Skills tab."
+  },
+  "tab_summaries": {
+    "overview": "No project is attached. The dashboard still opens. Skills, agent commands, and GitHub commands are available. Open a project folder and say wake up to attach that project.",
+    "system": "No project is attached. Architecture appears after wake up.",
+    "qa": "No project is attached. QA runs appear after wake up.",
+    "review": "No project is attached. Review findings appear after wake up.",
+    "security": "No project is attached. Security scan appears after wake up.",
+    "skills": "Core kit skills and the full Awesome Skills library are available with no project attached.",
+    "github": "No project is attached. GitHub command groups are listed on the Skills tab. Repo actions wait for wake up.",
+    "release": "No project is attached. Run, test, and ship commands appear after wake up."
+  },
+  "github_actions": [
+    {
+      "id": "status",
+      "label": "Status",
+      "mutates": false,
+      "prompts": []
+    },
+    {
+      "id": "fetch",
+      "label": "Fetch",
+      "mutates": false,
+      "prompts": []
+    },
+    {
+      "id": "pull",
+      "label": "Pull",
+      "mutates": true,
+      "prompts": [
+        {
+          "id": "confirm",
+          "label": "Pull latest commits into this branch?",
+          "type": "confirm"
+        }
+      ]
+    },
+    {
+      "id": "commit",
+      "label": "Commit",
+      "mutates": true,
+      "prompts": [
+        {
+          "id": "commit_message",
+          "label": "Commit name",
+          "type": "text"
+        },
+        {
+          "id": "confirm",
+          "label": "Create this commit?",
+          "type": "confirm"
+        }
+      ]
+    },
+    {
+      "id": "push",
+      "label": "Push",
+      "mutates": true,
+      "prompts": [
+        {
+          "id": "branch_mode",
+          "label": "Push to the current branch or a new branch?",
+          "type": "choice",
+          "options": [
+            {
+              "id": "current",
+              "label": "Current branch"
+            },
+            {
+              "id": "new",
+              "label": "New branch"
+            }
+          ]
+        },
+        {
+          "id": "branch_name",
+          "label": "New branch name",
+          "type": "text",
+          "when": {
+            "branch_mode": "new"
+          }
+        },
+        {
+          "id": "commit_message",
+          "label": "Commit name (needed if there are uncommitted changes)",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "id": "confirm",
+          "label": "Push now?",
+          "type": "confirm"
+        }
+      ]
+    },
+    {
+      "id": "branch",
+      "label": "New branch",
+      "mutates": true,
+      "prompts": [
+        {
+          "id": "branch_name",
+          "label": "New branch name",
+          "type": "text"
+        },
+        {
+          "id": "confirm",
+          "label": "Create and switch to this branch?",
+          "type": "confirm"
+        }
+      ]
+    },
+    {
+      "id": "checkout",
+      "label": "Switch branch",
+      "mutates": true,
+      "prompts": [
+        {
+          "id": "branch_name",
+          "label": "Branch to switch to",
+          "type": "text"
+        },
+        {
+          "id": "confirm",
+          "label": "Switch branch?",
+          "type": "confirm"
+        }
+      ]
+    },
+    {
+      "id": "pr_create",
+      "label": "Create PR",
+      "mutates": true,
+      "prompts": [
+        {
+          "id": "title",
+          "label": "Pull request title",
+          "type": "text"
+        },
+        {
+          "id": "body",
+          "label": "Pull request summary",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "id": "base",
+          "label": "Base branch",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "id": "confirm",
+          "label": "Create this pull request?",
+          "type": "confirm"
+        }
+      ]
+    },
+    {
+      "id": "pr_merge",
+      "label": "Merge PR",
+      "mutates": true,
+      "prompts": [
+        {
+          "id": "pr_number",
+          "label": "Pull request number",
+          "type": "text"
+        },
+        {
+          "id": "confirm",
+          "label": "Merge this pull request?",
+          "type": "confirm"
+        }
+      ]
+    }
+  ],
+  "updated": "2026-12-22T21:42:55",
+  "next_step": "Open a project and say wake up."
+}
